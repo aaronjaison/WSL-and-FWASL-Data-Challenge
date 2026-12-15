@@ -1,4 +1,6 @@
-# SkillCorner match data
+# WSL-and-FWASL-Data-Challenge
+
+## SkillCorner match data
 
 Use Python 3.11–3.15 and a SkillCorner account with access to the requested match and products. Install the [official SDK](https://skillcorner.gitlab.io/shared/skillcorner/getting_started/) in a virtual environment. In zsh, enter credentials at the prompts to keep them out of shell history.
 
